@@ -1,3 +1,9 @@
 Hello GitHub
+<<<<<<< HEAD
 New lineeee
 
+=======
+New line
+>>>>>>> feature1
+
+New line part 2
